@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Logo Design Briefs — MNS Students</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f4ef;
+  --card: #ffffff;
+  --ink: #1a1614;
+  --muted: #7a7570;
+  --border: #e2ddd8;
+  --accent-red: #d94f3d;
+  --accent-blue: #2657b8;
+  --accent-green: #2a7a4f;
+  --accent-gold: #c48a1e;
+  --accent-purple: #6b3fa0;
+  --accent-teal: #1d7d8a;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ── HEADER ── */
+.site-header {
+  background: var(--ink);
+  color: #f7f4ef;
+  padding: 60px 5% 50px;
+  position: relative;
+  overflow: hidden;
+}
+.site-header::after {
+  content: 'LOGO';
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Syne', sans-serif;
+  font-size: 14vw;
+  font-weight: 800;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+.header-tag {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.6);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 2px;
+  margin-bottom: 20px;
+}
+.site-header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  max-width: 700px;
+}
+.site-header h1 em {
+  font-style: normal;
+  color: #f5c842;
+}
+.header-sub {
+  margin-top: 16px;
+  color: rgba(255,255,255,0.55);
+  max-width: 560px;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.header-stats {
+  display: flex;
+  gap: 0;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 30px;
+  flex-wrap: wrap;
+}
+.h-stat {
+  padding-right: 40px;
+  margin-right: 40px;
+  border-right: 1px solid rgba(255,255,255,0.1);
+}
+.h-stat:last-child { border-right: none; }
+.h-stat-n {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #f5c842;
+  line-height: 1;
+}
+.h-stat-l {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-top: 4px;
+}
+
+/* ── FILTER BAR ── */
+.filter-bar {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.filter-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  margin-right: 6px;
+}
+.filter-btn {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 5px 14px;
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+/* ── GRID ── */
+.tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  padding: 0;
+  margin: 0;
+}
+
+/* ── CARD ── */
+.card {
+  background: var(--card);
+  padding: 28px 26px 24px;
+  position: relative;
+  transition: background 0.2s;
+}
+.card:hover { background: #fdfcfa; }
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+.task-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+.badges { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 3px;
+}
+.badge-type { background: #f0ece5; color: #6b5e4e; }
+.badge-easy { background: #e6f4ec; color: #2a7a4f; }
+.badge-medium { background: #fff3e0; color: #c48a1e; }
+.badge-hard { background: #fdecea; color: #d94f3d; }
+
+/* ── BRAND BLOCK ── */
+.brand-block {
+  border-left: 3px solid var(--ink);
+  padding-left: 14px;
+  margin-bottom: 20px;
+}
+.brand-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+.brand-tagline {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ── DETAIL ROWS ── */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+  margin-bottom: 18px;
+}
+.detail-item {}
+.detail-key {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+  display: block;
+}
+.detail-val {
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* ── COLOR CHIPS ── */
+.color-chips { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.chip {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.1);
+  display: inline-block;
+  flex-shrink: 0;
+}
+.chip-label { font-size: 11px; color: var(--muted); }
+
+/* ── DESCRIPTION ── */
+.desc-block {
+  background: #f7f4ef;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.desc-block p { font-size: 13px; line-height: 1.75; color: #3a3530; }
+
+/* ── DO / DON'T ── */
+.dos-donts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.do-block, .dont-block {
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+.do-block { background: #edf7f2; }
+.dont-block { background: #fdf2f1; }
+.dd-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.do-block .dd-title { color: #2a7a4f; }
+.dont-block .dd-title { color: #d94f3d; }
+.dd-list { list-style: none; }
+.dd-list li {
+  font-size: 12px;
+  color: #3a3530;
+  padding: 2px 0;
+  padding-left: 14px;
+  position: relative;
+}
+.dd-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
+
+/* ── INSPIRATION ── */
+.inspiration {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.insp-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.insp-tag {
+  font-size: 11px;
+  background: #f0ece5;
+  color: #6b5e4e;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ── ACCENT COLORS PER CARD ── */
+.ac-red .brand-block { border-left-color: var(--accent-red); }
+.ac-blue .brand-block { border-left-color: var(--accent-blue); }
+.ac-green .brand-block { border-left-color: var(--accent-green); }
+.ac-gold .brand-block { border-left-color: var(--accent-gold); }
+.ac-purple .brand-block { border-left-color: var(--accent-purple); }
+.ac-teal .brand-block { border-left-color: var(--accent-teal); }
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--ink);
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 13px;
+}
+.site-footer strong { color: #f5c842; }
+
+@media (max-width:640px) {
+  .tasks-grid { grid-template-columns: 1fr; }
+  .detail-grid { grid-template-columns: 1fr; }
+  .dos-donts { grid-template-columns: 1fr; }
+  .h-stat { border-right: none; margin-right: 0; padding-right: 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-tag">MNS Students · Logo Practice</div>
+  <h1>50 Real-World<br><em>Logo Design Briefs</em></h1>
+  <p class="header-sub">Bilkul asli client brief ki tarah — har task mein brand name, tagline, description, colors, do's & don'ts aur inspiration sab kuch diya gaya hai. In tasks ko kar ke real client ka kaam karna asaan ho jayega.</p>
+  <div class="header-stats">
+    <div class="h-stat"><div class="h-stat-n">50</div><div class="h-stat-l">Briefs</div></div>
+    <div class="h-stat"><div class="h-stat-n">12</div><div class="h-stat-l">Logo Types</div></div>
+    <div class="h-stat"><div class="h-stat-n">3</div><div class="h-stat-l">Levels</div></div>
+    <div class="h-stat"><div class="h-stat-n">10+</div><div class="h-stat-l">Industries</div></div>
+  </div>
+</header>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active" onclick="filterCards('all',this)">Sab / All</button>
+  <button class="filter-btn" onclick="filterCards('easy',this)">Easy</button>
+  <button class="filter-btn" onclick="filterCards('medium',this)">Medium</button>
+  <button class="filter-btn" onclick="filterCards('hard',this)">Hard</button>
+  <button class="filter-btn" onclick="filterCards('food',this)">Food</button>
+  <button class="filter-btn" onclick="filterCards('tech',this)">Tech</button>
+  <button class="filter-btn" onclick="filterCards('fashion',this)">Fashion</button>
+  <button class="filter-btn" onclick="filterCards('health',this)">Health</button>
+  <button class="filter-btn" onclick="filterCards('desi',this)">Desi/Local</button>
+</div>
+
+<!-- TASKS GRID -->
+<div class="tasks-grid" id="tasksGrid">
+
+<!-- ═══════════════════════════════ TASK 01 ═══════════════════════════════ -->
+<div class="card ac-red" data-tags="easy food desi">
+  <div class="card-header">
+    <span class="task-num">TASK 01</span>
+    <div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-easy">Easy</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Brew & Bloom</div>
+    <div class="brand-tagline">"Every cup tells a story."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Artisan Coffee Shop</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Wordmark only</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Young adults, 20–35</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Warm, cozy, handcrafted</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Serif or script, warm weight</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Horizontal + stacked</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#3b1f0e" title="Dark Espresso"></span>
+      <span class="chip" style="background:#c87941" title="Warm Caramel"></span>
+      <span class="chip" style="background:#f2e8d9" title="Cream"></span>
+      <span class="chip" style="background:#8c4a2f" title="Terracotta"></span>
+      <span class="chip-label">Espresso · Caramel · Cream · Terracotta</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Client ek local coffee shop ke liye logo chahta hai jo warmth aur handmade quality feel karaaye. Koi icon nahi — sirf typography se sab kuch express karna hai. Font ka character hi brand ki pehchaan hogi. "Brew" ko kuch alag style mein likho aur "&" sign ko decorative banana hai.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Custom ligatures</li><li>Warm serif font use karo</li><li>Tagline bhi include karo</li><li>Coffee feel aaye typography mein</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Sans-serif font mat use karo</li><li>Cold/blue tones avoid karo</li><li>Too many fonts mat use karo</li><li>Icon bilkul nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Intelligentsia</span><span class="insp-tag">Blue Bottle Coffee</span><span class="insp-tag">Stumptown</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 02 ═══════════════════════════════ -->
+<div class="card ac-blue" data-tags="easy">
+  <div class="card-header">
+    <span class="task-num">TASK 02</span>
+    <div class="badges"><span class="badge badge-type">Lettermark</span><span class="badge badge-easy">Easy</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Khawar & Associates</div>
+    <div class="brand-tagline">"Justice, clarity, trust."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Law Firm</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Lettermark — "K&A"</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Corporate clients, HNI</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Professional, authoritative</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Classic serif, bold weight</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Square icon + full name version</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#0d1b3e" title="Deep Navy"></span>
+      <span class="chip" style="background:#c9a84c" title="Gold"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Deep Navy · Gold · White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Client ek established law firm hai jo naya brand identity chahta hai. "K&A" initials ko ek strong logomark mein banana hai. Negative space ka use karo agar creative idea aaye — jaise "K" ke andar scale of justice ya "&" mein kuch hidden. Embossing ke liye bhi suitable hona chahiye logo.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Serif typeface use karo</li><li>Negative space explore karo</li><li>Golden ratio apply karo</li><li>Letterpress feel optional</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Playful/rounded fonts avoid</li><li>Bright colors mat use karo</li><li>Clipart scales/gavels nahi</li><li>Complex details avoid karo</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Cravath Law</span><span class="insp-tag">Sullivan & Cromwell</span><span class="insp-tag">Clifford Chance</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 03 ═══════════════════════════════ -->
+<div class="card ac-green" data-tags="medium tech">
+  <div class="card-header">
+    <span class="task-num">TASK 03</span>
+    <div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Paisa Pro</div>
+    <div class="brand-tagline">"Apka paisa, apka control."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Mobile Finance App</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Icon + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Pakistani youth, 18–30</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Modern, trustworthy, bold</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Geometric sans-serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">App icon + horizontal logo</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a0a4d" title="Deep Purple"></span>
+      <span class="chip" style="background:#4cff91" title="Electric Green"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Deep Purple · Electric Green · White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Ek fintech startup logo chahta hai jo Pakistani market ke liye relatable ho. Icon mein coin ya upward trend ka abstract geometric form hona chahiye — seedha graph nahi. App icon 32x32px pe bhi clearly recognizable hona chahiye. Wordmark bold aur confident ho. Tagline optional include karna hai.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>App icon version bhi banao</li><li>Geometric icon shapes</li><li>Bold wordmark</li><li>Growth/money feel subtle</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Literal coin image nahi</li><li>Generic dollar sign nahi</li><li>Too many details in icon</li><li>Weak/thin font avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Easypaisa</span><span class="insp-tag">Stripe</span><span class="insp-tag">Wise</span><span class="insp-tag">JazzCash</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 04 ═══════════════════════════════ -->
+<div class="card ac-red" data-tags="medium food desi">
+  <div class="card-header">
+    <span class="task-num">TASK 04</span>
+    <div class="badges"><span class="badge badge-type">Pictorial</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Tikka Town</div>
+    <div class="brand-tagline">"Desi flavour, modern vibe."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Pakistani Fast Food</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Pictorial + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Families, 18–40</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Bold, energetic, desi</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Display, chunky, punchy</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Signboard + packaging</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#c0392b" title="Red"></span>
+      <span class="chip" style="background:#f39c12" title="Saffron Yellow"></span>
+      <span class="chip" style="background:#1a5c2b" title="Pakistan Green"></span>
+      <span class="chip" style="background:#1a1a1a" title="Near Black"></span>
+      <span class="chip-label">Red · Saffron · Green · Black</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Client ek desi fast food chain khol raha hai jo burger aur tikka dono serve karta hai. Logo mein flame ya tikka skewer ka stylized icon chahiye. Pakistani culture ka touch hona chahiye — bilkul western fast food brands ki copy nahi. Signboard pe bhi acha lagna chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Bold, thick typography</li><li>Flame/skewer icon stylized</li><li>High contrast colors</li><li>Desi cultural touch</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>McDonalds jaisi feel nahi</li><li>Thin/elegant font avoid</li><li>Pastel colors bilkul nahi</li><li>Over-complicated icon nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Nando's</span><span class="insp-tag">Burger Lab PK</span><span class="insp-tag">Johnny & Jugnu</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 05 ═══════════════════════════════ -->
+<div class="card ac-teal" data-tags="hard health">
+  <div class="card-header">
+    <span class="task-num">TASK 05</span>
+    <div class="badges"><span class="badge badge-type">Abstract Mark</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Sakoon Space</div>
+    <div class="brand-tagline">"Find stillness within."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Yoga & Wellness Studio</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract Mark + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Women, 25–45, urban</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Serene, spiritual, premium</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Light weight serif or minimal</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">App icon + studio signage</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#7aab8a" title="Sage Green"></span>
+      <span class="chip" style="background:#e8d5c0" title="Dusty Peach"></span>
+      <span class="chip" style="background:#f9f6f1" title="Off White"></span>
+      <span class="chip" style="background:#4a6255" title="Deep Sage"></span>
+      <span class="chip-label">Sage · Peach · Off-White · Deep Sage</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Wellness studio ka logo chahiye jo sirf abstract geometric form se breathe karta hua feel kare. Koi direct yoga pose, lotus, ya human body shape nahi — sirf curves aur geometric flow. Shape ko dekhne se hi calm feel aaye. Logo breathing ya movement ka illusion de sakta hai. Premium aur modern feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Flowing curves explore karo</li><li>Negative space wisely use karo</li><li>Breathing/movement feel</li><li>Minimal color use karo</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Lotus flower cliche avoid</li><li>Human silhouette nahi</span></li><li>OM symbol directly nahi</li><li>Busy/complex mark avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Headspace</span><span class="insp-tag">Calm App</span><span class="insp-tag">Lululemon</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 06 ═══════════════════════════════ -->
+<div class="card ac-gold" data-tags="hard">
+  <div class="card-header">
+    <span class="task-num">TASK 06</span>
+    <div class="badges"><span class="badge badge-type">Mascot</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Ustaad Owl</div>
+    <div class="brand-tagline">"Learning made fun, always."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Kids Education App</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Mascot + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Children 5–12, parents</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Friendly, smart, playful</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Rounded, friendly sans</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">App icon + full horizontal</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#0d9488" title="Teal"></span>
+      <span class="chip" style="background:#facc15" title="Yellow"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip" style="background:#f97316" title="Orange"></span>
+      <span class="chip-label">Teal · Yellow · White · Orange</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Urdu/English bilingual kids learning app ke liye mascot design karna hai. Owl ko professor style dena hai — graduation cap ya reading glasses optional. Flat illustration style mein hona chahiye, 3D nahi. App icon pe sirf owl ka face clearly show ho. Overall logo mein naam bhi aaye "Ustaad Owl" — Urdu feel bhi optional deni hai wordmark mein.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Flat vector style use karo</li><li>Expressive eyes banana</li><li>Friendly, approachable feel</li><li>App icon version bhi</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>3D ya realistic style nahi</li><li>Scary ya serious expression</li><li>Too many details in icon</li><li>Dark/dull colors avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Duolingo</span><span class="insp-tag">ABCMouse</span><span class="insp-tag">Khan Academy Kids</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 07 ═══════════════════════════════ -->
+<div class="card ac-red" data-tags="medium">
+  <div class="card-header">
+    <span class="task-num">TASK 07</span>
+    <div class="badges"><span class="badge badge-type">Vintage Badge</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Classic Cut Co.</div>
+    <div class="brand-tagline">"Old school style, new age confidence."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Premium Barber Shop</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Vintage Badge / Emblem</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Men, 20–45</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Classic, masculine, retro</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Retro serif + condensed</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Badge for t-shirts + signage</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip" style="background:#c0392b" title="Deep Red"></span>
+      <span class="chip" style="background:#f5f5f0" title="Off White"></span>
+      <span class="chip-label">Black · Deep Red · Off-White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>1950s–60s American barbershop ki aesthetic se inspired badge logo chahiye. Logo mein straight razor, scissors, ya barber pole ka element zaroor hona chahiye. Circular ya shield shape mein enclosed emblem banaana hai. Decorative borders, ornamental lines, aur "Est. 2024" type detail deni hai. Print-ready aur merchandise-ready hona chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Circular/shield badge shape</li><li>Decorative inner borders</li><li>Retro serif fonts</li><li>Established year add karo</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Modern flat style avoid</li><li>Sans-serif font nahi</li><li>Bright colors avoid karo</li><li>Too simple mat rakhna</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Beardbrand</span><span class="insp-tag">Truefitt & Hill</span><span class="insp-tag">The Art of Shaving</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 08 ═══════════════════════════════ -->
+<div class="card ac-blue" data-tags="hard">
+  <div class="card-header">
+    <span class="task-num">TASK 08</span>
+    <div class="badges"><span class="badge badge-type">Minimalist</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Lines Studio</div>
+    <div class="brand-tagline">"Architecture in its purest form."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Architecture Firm</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract line mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Premium real estate clients</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Ultra minimal, refined, elite</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Geometric, ultra-thin</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Letterhead + business card</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Black on White ONLY</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Ultra-premium architecture firm ka logo sirf lines se banana hai — maximum 6 lines. In lines se building, space, ya structure ka abstract illusion create karna hai. No curves allowed. Wordmark bhi razor-thin geometric font mein hoga. Yeh logo letterhead, business card aur signage sab pe elegant lagna chahiye. Concept hi sab kuch hai yahan.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Max 6 lines ka rule follow karo</li><li>Structure/space ka illusion</li><li>Perfect geometric precision</li><li>Whitespace ko design karo</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Curves bilkul nahi</li><li>Colors nahi use karne</li><li>Literal building mat banao</li><li>Complex shapes avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Zaha Hadid Architects</span><span class="insp-tag">BIG Architects</span><span class="insp-tag">Snøhetta</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 09 ═══════════════════════════════ -->
+<div class="card ac-green" data-tags="medium desi food">
+  <div class="card-header">
+    <span class="task-num">TASK 09</span>
+    <div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Mitti Wala</div>
+    <div class="brand-tagline">"Seedha khet se, aapke liye."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Organic Farm Brand</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Icon + Wordmark combo</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Health-conscious families</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Natural, honest, warm, desi</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Hand-drawn or organic serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Packaging + social media</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#5a6e2c" title="Olive Green"></span>
+      <span class="chip" style="background:#8b5e3c" title="Warm Brown"></span>
+      <span class="chip" style="background:#f2e8d2" title="Cream"></span>
+      <span class="chip" style="background:#d4a853" title="Wheat Gold"></span>
+      <span class="chip-label">Olive · Brown · Cream · Wheat Gold</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Desi organic farm brand ka logo chahiye jo seedha khet aur mitti ka feel de. Icon mein wheat sheaf (gandum ki bali), leaf, ya sun rising over field ka hand-drawn vector banana hai. Typography mein Urdu script optional hai — bilingual version bonus point. Packaging pe stamp ki tarah lagna chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Hand-drawn texture optional</li><li>Wheat/leaf natural element</li><li>Urdu typography explore karo</li><li>Stamp feel optional</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Corporate/tech feel avoid</li><li>Blue/purple colors nahi</li><li>Overly polished style nahi</li><li>Generic leaf clipart nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Organic Valley</span><span class="insp-tag">Naturo PK</span><span class="insp-tag">Whole Foods Market</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 10 ═══════════════════════════════ -->
+<div class="card ac-blue" data-tags="medium tech">
+  <div class="card-header">
+    <span class="task-num">TASK 10</span>
+    <div class="badges"><span class="badge badge-type">Geometric</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">ShieldX</div>
+    <div class="brand-tagline">"Your data. Defended."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Cybersecurity Company</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric icon + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Enterprises, IT teams</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Strong, digital, reliable</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold geometric sans, no-nonsense</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Website header + favicon</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#0b1d3a" title="Dark Navy"></span>
+      <span class="chip" style="background:#2d8cff" title="Electric Blue"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Dark Navy · Electric Blue · White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Cybersecurity firm ka logo chahiye. Shield shape ka non-obvious modern reinterpretation karna hai — seedha pentagon shield nahi chahiye. Shield ke andar "X" ya hexagon grid ka element integrate karo. Flat vector, no gradients. Koi detail itni choti nahi ho jata favicon pe nazar na aaye. Bold aur powerful feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Modern shield interpretation</li><li>Flat, no gradients</li><li>Strong geometric shapes</li><li>Favicon test karo</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Basic pentagon shield nahi</li><li>3D effects avoid</li><li>Padlock cliche avoid</li><li>Too many details avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">CrowdStrike</span><span class="insp-tag">Palo Alto Networks</span><span class="insp-tag">Fortinet</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 11 ═══════════════════════════════ -->
+<div class="card ac-gold" data-tags="medium food desi">
+  <div class="card-header">
+    <span class="task-num">TASK 11</span>
+    <div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Zafran</div>
+    <div class="brand-tagline">"Where heritage meets elegance."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Pakistani Fine Dining</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Elegant wordmark + subtle icon</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Affluent diners, 30–60</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Regal, refined, Mughal-inspired</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Custom high-end serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Menu cover + restaurant signage</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#5c1a1a" title="Deep Maroon"></span>
+      <span class="chip" style="background:#c9952a" title="Gold"></span>
+      <span class="chip" style="background:#f7f0e6" title="Ivory"></span>
+      <span class="chip-label">Deep Maroon · Gold · Ivory</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Luxury Pakistani fine dining restaurant ka brand identity chahiye. "Zafran" (saffron) naam se inspired — saffron flower ka ek delicate abstract element wordmark ke saath integrate karna hai. Typography ko almost calligraphic feel deni hai. Gold foil embossing ke liye suitable hona chahiye. Mughal architecture patterns se inspiration le sakte hain borders ke liye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Luxury serif typography</li><li>Subtle saffron motif</li><li>Gold emboss-ready design</li><li>Mughal pattern optional border</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Bright/neon colors nahi</li><li>Cartoonish elements avoid</li><li>Too many details/clutter</li><li>Western fast food feel nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Nobu</span><span class="insp-tag">Coya London</span><span class="insp-tag">Bukhara Delhi</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 12 ═══════════════════════════════ -->
+<div class="card ac-purple" data-tags="hard">
+  <div class="card-header">
+    <span class="task-num">TASK 12</span>
+    <div class="badges"><span class="badge badge-type">Negative Space</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Frame & Eye</div>
+    <div class="brand-tagline">"Every frame is a new world."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Photography Studio</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Negative Space Logomark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Creative clients, brands</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Clever, creative, minimal</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Clean geometric sans</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Watermark + business card</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Black & White ONLY</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Photography studio ka logo jis mein negative space technique use ho. Camera frame shape ke andar ek eye hidden ho — ya koi doosri creative interpretation. Dono shapes simultaneously clearly readable honi chahiyein. Yeh "aha moment" wala logo hai — pehle ek cheez nazar aaye, phir doosri. Concept strongest element hai yahan.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Dono shapes clearly visible</li><li>Clever "aha" concept</li><li>Perfect geometric execution</li><li>Black/white only</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Colors mat use karo</li><li>Literal camera drawing nahi</li><li>Forced/unnatural shapes avoid</li><li>Too complex avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">FedEx arrow</span><span class="insp-tag">WWF panda</span><span class="insp-tag">NBC peacock</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 13 ═══════════════════════════════ -->
+<div class="card ac-purple" data-tags="hard tech">
+  <div class="card-header">
+    <span class="task-num">TASK 13</span>
+    <div class="badges"><span class="badge badge-type">Mascot</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Pixel Panda</div>
+    <div class="brand-tagline">"Game on. Level up."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Gaming YouTube Channel</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Character Mascot + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Gamers, Gen-Z, 14–28</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Bold, edgy, energetic</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold display, gaming font</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">YouTube avatar + banner</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip" style="background:#ff2d78" title="Neon Pink"></span>
+      <span class="chip" style="background:#00f5d4" title="Neon Cyan"></span>
+      <span class="chip-label">Black · White · Neon Pink OR Neon Cyan</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Gaming brand ka mascot — panda jo ek badass gamer ho. Headphones pehne, controller hold kiye, ya cool pose mein. Flat vector bold outlines wala style. "Pixel" word se hint lena hai — panda ke kuch elements pixel/8-bit style mein bhi ho sakte hain (optional but cool). YouTube profile picture pe sirf panda face aana chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Bold thick outlines</li><li>Cool/edgy expression</li><li>Pixel art element optional</li><li>YT avatar version bhi</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Cute/kawaii feel avoid</li><li>Realistic style nahi</li><li>Pastel colors avoid</li><li>Too many details</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Ninja (streamer)</span><span class="insp-tag">PewDiePie</span><span class="insp-tag">Riot Games</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 14 ═══════════════════════════════ -->
+<div class="card ac-green" data-tags="medium desi food">
+  <div class="card-header">
+    <span class="task-num">TASK 14</span>
+    <div class="badges"><span class="badge badge-type">Heritage Badge</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Chai Walay 1947</div>
+    <div class="brand-tagline">"Pakistan ki pehli chai."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Premium Chai Brand</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Heritage Seal / Stamp</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Patriotic Pakistanis, 25–55</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Heritage, pride, warmth</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Classic serif + Nastaleeq optional</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Tea packaging + gift boxes</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a4a2e" title="Forest Green"></span>
+      <span class="chip" style="background:#c8872a" title="Copper Gold"></span>
+      <span class="chip" style="background:#f5ede0" title="Cream"></span>
+      <span class="chip-label">Forest Green · Copper Gold · Cream</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Pakistan ki independence se inspired premium chai brand. "1947" year prominently dikhni chahiye. Tea cup se uthta steam + crescent/star ka motif subtly integrate karna hai. Circular stamp ya seal format mein hoga — bilkul jaise kisi purani cheez pe royal seal ho. Urdu aur English dono mein naam likha ho packaging ke liye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>"1947" prominently dikhao</li><li>Steam + crescent integrate</li><li>Circular seal format</li><li>Urdu typography explore</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Modern/tech feel nahi</li><li>Bright neon colors avoid</li><li>Overcrowded design avoid</li><li>Generic tea bag clipart nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Tapal Heritage</span><span class="insp-tag">Twinings</span><span class="insp-tag">Ahmad Tea</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 15 ═══════════════════════════════ -->
+<div class="card ac-gold" data-tags="hard fashion">
+  <div class="card-header">
+    <span class="task-num">TASK 15</span>
+    <div class="badges"><span class="badge badge-type">Monogram</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Sana Mir Couture</div>
+    <div class="brand-tagline">"Crafted for the extraordinary."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Luxury Fashion Label</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Interlocking Monogram</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">HNI Women, 28–55</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Timeless, luxury, editorial</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Custom serif, ultra-refined</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Clothing tag + embossed packaging</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip" style="background:#d4af37" title="Gold"></span>
+      <span class="chip-label">Black & Gold ONLY</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>"SM" initials ko interlocking monogram mein banana hai jahan dono letters ek doosre ke andar ho jaayein. LV, Gucci, Chanel jaise luxury monograms se inspiration lo — lekin copy mat karo. Embossing ke liye suitable hona chahiye. Full wordmark version alag bhi banana hai. Yeh logo kapdon pe bhi print hoga thread embroidery mein.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>S+M interlocking elegantly</li><li>Emboss-ready design</li><li>Luxury serif influence</li><li>Full name version bhi</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>LV/Gucci copy avoid</li><li>Colors add mat karo</li><li>Sans-serif avoid</li><li>Busy/cluttered design nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Louis Vuitton</span><span class="insp-tag">Chanel</span><span class="insp-tag">Élan Pakistan</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 16 ═══════════════════════════════ -->
+<div class="card ac-teal" data-tags="medium tech">
+  <div class="card-header">
+    <span class="task-num">TASK 16</span>
+    <div class="badges"><span class="badge badge-type">App Icon</span><span class="badge badge-medium">Medium</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">FlowDesk</div>
+    <div class="brand-tagline">"Your workflow, perfected."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Productivity SaaS App</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">App Icon + Wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Remote workers, freelancers</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Clean, focused, modern</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Clean geometric sans, medium weight</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">iOS/Android app icon + web</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1e40af" title="Deep Blue"></span>
+      <span class="chip" style="background:#38bdf8" title="Sky Blue"></span>
+      <span class="chip" style="background:#f0f9ff" title="Light"></span>
+      <span class="chip-label">Deep Blue → Sky Blue gradient + Light</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Productivity app ka icon banana hai jo rounded square (squircle) mein fit ho. Icon "flow" ya "movement" ko abstract represent kare — koi literal checkbox ya list nahi. App store mein bhi standout kare. Icon ko 32x32px, 64x64px, aur 512x512px — teeno sizes pe test karna hai. Wordmark clean aur readable ho.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Squircle format mein design</li><li>Multiple size pe test karo</li><li>Abstract flow/movement icon</li><li>Cool blue tones use karo</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Checkbox/tick cliche nahi</li><li>List icon avoid karo</li><li>Warm colors avoid</li><li>Too busy icon avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Notion</span><span class="insp-tag">Linear</span><span class="insp-tag">Todoist</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 17 ═══════════════════════════════ -->
+<div class="card ac-green" data-tags="hard desi">
+  <div class="card-header">
+    <span class="task-num">TASK 17</span>
+    <div class="badges"><span class="badge badge-type">Sports Crest</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Lahore Lions</div>
+    <div class="brand-tagline">"Roar. Rise. Rule."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">PSL Cricket Team</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Sports Crest / Shield</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Cricket fans, all ages</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Powerful, aggressive, fan-worthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold sports display font</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Jersey + stadium + merchandise</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#1a5c2b" title="Pakistan Green"></span>
+      <span class="chip" style="background:#e67e22" title="Orange"></span>
+      <span class="chip" style="background:#f5f5f5" title="White"></span>
+      <span class="chip" style="background:#1a1a1a" title="Black"></span>
+      <span class="chip-label">Pakistan Green · Orange · White · Black</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>PSL-level cricket franchise ka sports crest logo banana hai. Lion ka aggressive, stylized head — realistic nahi, vector illustration. Cricket bat ya ball ka element shield mein subtle integrate karo. Shield format mein enclosed hoga sab. Jersey pe embroidery bhi hogi, stadium ke baaher bhi lagega — hath dhone ke baad bhi mardana lagta rahe.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Aggressive lion head</li><li>Shield/crest format</li><li>Cricket element subtle add</li><li>Jersey-ready design</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Cute/realistic lion nahi</li><li>Too many colors avoid</li><li>Thin/weak lines avoid</li><li>Overcomplicated nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">PSL Lahore Qalandars</span><span class="insp-tag">Chicago Bulls</span><span class="insp-tag">Chennain Super Kings</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 18 ═══════════════════════════════ -->
+<div class="card ac-teal" data-tags="hard">
+  <div class="card-header">
+    <span class="task-num">TASK 18</span>
+    <div class="badges"><span class="badge badge-type">Geometric Abstract</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Apex Advisory</div>
+    <div class="brand-tagline">"Strategy. Growth. Results."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Management Consulting</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract geometric mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">C-suite executives</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Confident, strategic, premium</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Sharp, clean, authoritative sans</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Business card + pitch deck</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#2d3a3a" title="Charcoal"></span>
+      <span class="chip" style="background:#00b4cc" title="Teal"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Charcoal · Teal · White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Consulting firm ke liye pure geometric shapes se abstract mark banana hai jo "apex" (peak/top) ko suggest kare. Seedha triangle ya arrow bilkul nahi — creative geometric interpretation chahiye. Sirf basic shapes (circle, triangle, square, rectangle, line) use karne hain. Concept itna strong hona chahiye ke logo ko dekhte hi "growth" aur "strategy" feel aaye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Only basic geometric shapes</li><li>Clever non-obvious concept</li><li>Whitespace as design element</li><li>Scalable at all sizes</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Literal triangle arrow nahi</li><li>Graph/chart elements avoid</li><li>Busy/complex mark nahi</li><li>Generic bar chart nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">McKinsey</span><span class="insp-tag">Deloitte</span><span class="insp-tag">Accenture</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 19 ═══════════════════════════════ -->
+<div class="card ac-red" data-tags="easy food">
+  <div class="card-header">
+    <span class="task-num">TASK 19</span>
+    <div class="badges"><span class="badge badge-type">Illustrated Combo</span><span class="badge badge-easy">Easy</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Dough & Dream</div>
+    <div class="brand-tagline">"Baked with love, served with joy."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Artisan Bakery</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Illustrated icon + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Women, millennials, foodies</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Cozy, feminine, Instagram-worthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Script for "Dough" + serif for "&Dream"</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Box packaging + social media</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#f2b8c6" title="Pastel Pink"></span>
+      <span class="chip" style="background:#e8d5b7" title="Warm Beige"></span>
+      <span class="chip" style="background:#4a2c2a" title="Dark Chocolate"></span>
+      <span class="chip" style="background:#f9f5f0" title="Cream White"></span>
+      <span class="chip-label">Pastel Pink · Beige · Chocolate · Cream</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Female-owned artisan bakery ka charming logo chahiye. Croissant, bread loaf, ya cupcake ka hand-drawn vector illustration. "Dough" ek beautiful script font mein likha ho aur "&Dream" ek clean serif mein. Instagram ke liye perfect — profile picture pe bhi acha lagne chahiye. Packaging box pe bhi print hoga ribbon ke saath.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Two-font combination</li><li>Hand-drawn baked item</li><li>Feminine soft colors</li><li>Instagram-worthy feel</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Masculine/bold style avoid</li><li>Dark heavy colors avoid</li><li>Boring stock icon avoid</li><li>All caps wordmark avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">Ladurée</span><span class="insp-tag">Magnolia Bakery</span><span class="insp-tag">Crumbl Cookies</span></div>
+</div>
+
+<!-- ═══════════════════════════════ TASK 20 ═══════════════════════════════ -->
+<div class="card ac-purple" data-tags="hard desi">
+  <div class="card-header">
+    <span class="task-num">TASK 20</span>
+    <div class="badges"><span class="badge badge-type">NGO Rebrand</span><span class="badge badge-hard">Hard</span></div>
+  </div>
+  <div class="brand-block">
+    <div class="brand-name">Umeed Foundation</div>
+    <div class="brand-tagline">"Roshni denge, raahein banaayenge."</div>
+  </div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Youth Empowerment NGO</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Symbolic mark + bilingual wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Donors, youth, govt partners</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Hopeful, empowering, credible</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Humanist sans + Nastaleeq Urdu</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Letterhead + donor reports</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px">
+    <span class="detail-key">Color Palette</span>
+    <div class="color-chips">
+      <span class="chip" style="background:#f59e0b" title="Warm Amber"></span>
+      <span class="chip" style="background:#1e3a5f" title="Deep Blue"></span>
+      <span class="chip" style="background:#ffffff" title="White"></span>
+      <span class="chip-label">Warm Amber · Deep Blue · White</span>
+    </div>
+  </div>
+  <div class="desc-block"><p>Youth empowerment NGO ka rebrand logo banana hai. "Umeed" (hope) aur "action" dono convey karne hain simultaneously. Koi cliche hand holding, globe, ya dove nahi. Abstract symbol ya "U" letter se ek clever concept nikalo jo light, path, ya growth suggest kare. Bilingual wordmark — English upar, Urdu neeche ya side mein. UN/govt meetings mein bhi use hoga.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Clever symbolic concept</li><li>Bilingual wordmark</li><li>Hope + action dono convey</li><li>Professional/credible feel</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Holding hands cliche avoid</li><li>Globe/dove imagery avoid</li><li>Childish/cartoonish nahi</li><li>Single language only nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo Brands:</span><span class="insp-tag">UNICEF</span><span class="insp-tag">Edhi Foundation</span><span class="insp-tag">Shaukat Khanum</span></div>
+</div>
+
+<!-- TASKS 21–50 -->
+
+<!-- ═══ 21 ═══ -->
+<div class="card ac-blue" data-tags="easy health">
+  <div class="card-header"><span class="task-num">TASK 21</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">MedPlus Clinic</div><div class="brand-tagline">"Your health, our priority."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Multi-specialty Clinic</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Medical cross + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">General public, families</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Trustworthy, clean, caring</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Clean humanist sans-serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Clinic signboard + prescription pad</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0077b6"></span><span class="chip" style="background:#00b4d8"></span><span class="chip" style="background:#ffffff"></span><span class="chip-label">Medical Blue · Sky Blue · White</span></div></div>
+  <div class="desc-block"><p>Medical clinic ka logo jo reassuring aur professional lage. Medical cross ka ek fresh, non-generic interpretation banao — cross ko creative geometric form mein reinterpret karo. "Plus" sign wordmark mein subtle hai. Clinic board, prescription pad, aur white coat badges — sab pe use hoga.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Cross ka fresh take</li><li>Clean blue tones</li><li>Readable at small sizes</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Red cross (trademarked)</li><li>Stethoscope cliche</li><li>Complicated icon</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Agha Khan Hospital</span><span class="insp-tag">DoctorHere PK</span></div>
+</div>
+
+<!-- ═══ 22 ═══ -->
+<div class="card ac-purple" data-tags="medium fashion">
+  <div class="card-header"><span class="task-num">TASK 22</span><div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Threads & Theory</div><div class="brand-tagline">"Wear your thinking."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Streetwear Clothing Brand</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Bold typographic wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Youth 16–28, urban</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Edgy, intellectual, cool</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold extended display, custom</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Clothing tags + hoodies</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a1a1a"></span><span class="chip" style="background:#f5f5f5"></span><span class="chip" style="background:#e63946"></span><span class="chip-label">Black · Off-White · Accent Red</span></div></div>
+  <div class="desc-block"><p>Urban streetwear brand ka bold wordmark. "&" sign ke andar koi creative element integrate karo. Font ko slightly customize karo — completely stock font nahi chalega. Clothing tag, hoodie front/back, aur cap embroidery — teeno ke liye suitable hona chahiye. Stacked aur horizontal dono versions banana hai.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Customized font letterforms</li><li>Bold high contrast</li><li>Stacked version bhi</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Completely stock font</li><li>Pastel colors avoid</li><li>Script font avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Supreme</span><span class="insp-tag">Off-White</span><span class="insp-tag">Khaadi</span></div>
+</div>
+
+<!-- ═══ 23 ═══ -->
+<div class="card ac-green" data-tags="medium tech">
+  <div class="card-header"><span class="task-num">TASK 23</span><div class="badges"><span class="badge badge-type">Abstract</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">GreenGrid</div><div class="brand-tagline">"Powering a sustainable future."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Solar Energy Company</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract icon + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Homeowners, businesses</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Clean, progressive, trustworthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Modern geometric sans</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Vehicle branding + website</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#16a34a"></span><span class="chip" style="background:#fbbf24"></span><span class="chip" style="background:#1e293b"></span><span class="chip-label">Green · Solar Yellow · Dark</span></div></div>
+  <div class="desc-block"><p>Solar energy company ka icon banao jis mein sun aur grid/circuit ka combination ho — lekin seedha cartoon sun bilkul nahi. Abstract geometric form mein solar panel ki grid lines aur radiant energy combine karo. Vehicle branding bhi hoga so bold aur visible hona chahiye. "Green" aur "Grid" dono concepts visually represent karo.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Grid + sun abstract combination</li><li>Bold vehicle-ready design</li><li>Progressive feel</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Cartoon sun avoid</li><li>Leaf cliche avoid</li><li>Too many details</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">SolarEdge</span><span class="insp-tag">Tesla Energy</span></div>
+</div>
+
+<!-- ═══ 24 ═══ -->
+<div class="card ac-red" data-tags="easy desi food">
+  <div class="card-header"><span class="task-num">TASK 24</span><div class="badges"><span class="badge badge-type">Pictorial</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">Gol Gappa Gang</div><div class="brand-tagline">"Har cheez ka apna swad hota hai."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Street Food Brand / Cart</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Fun illustrated pictorial</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Everyone — all ages</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Fun, loud, street culture</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold chunky, playful</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Cart signage + paper cups</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#16a34a"></span><span class="chip" style="background:#ef4444"></span><span class="chip" style="background:#f59e0b"></span><span class="chip" style="background:#1a1a1a"></span><span class="chip-label">Green · Red · Yellow · Black</span></div></div>
+  <div class="desc-block"><p>Desi street food brand ka colorful, energetic logo. Gol gappa ka cute illustrated icon banana hai jis se khane ki tamanna ho. Urdu ya Roman Urdu mein "Gol Gappa Gang" bold typography mein likha ho. Yeh cart pe bhi lagega aur social media pe bhi. High energy, street culture, desi pride sab ek saath.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Colorful fun illustration</li><li>Urdu/Roman typography</li><li>High contrast bold</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Serious/formal feel nahi</li><li>Muted colors avoid</li><li>Fine dining style nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Tacos El Gordo</span><span class="insp-tag">Biryani By Kilo</span></div>
+</div>
+
+<!-- ═══ 25 ═══ -->
+<div class="card ac-teal" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 25</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">SkyRoute Travel</div><div class="brand-tagline">"Your journey begins with us."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Travel Agency</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Icon + wordmark combination</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Travelers, 25–50</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Adventure, reliable, modern</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Clean bold sans + light tagline</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Website + boarding pass print</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0369a1"></span><span class="chip" style="background:#38bdf8"></span><span class="chip" style="background:#f97316"></span><span class="chip-label">Ocean Blue · Sky Blue · Sunset Orange</span></div></div>
+  <div class="desc-block"><p>Travel agency ka logo jis mein sky, route, ya journey ka abstract combination ho. Airplane path jo "S" letter bana raha ho — ya koi aur clever typography integration. Boarding pass, brochure cover, aur website header — sab pe fit ho. Icon alone bhi recognizable hona chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Sky + route combination</li><li>Letter integration clever</li><li>Boarding pass-ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic airplane clip art</li><li>Globe cliche avoid</li><li>Too literal avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Airbnb</span><span class="insp-tag">Air Arabia</span></div>
+</div>
+
+<!-- ═══ 26 ═══ -->
+<div class="card ac-gold" data-tags="hard fashion">
+  <div class="card-header"><span class="task-num">TASK 26</span><div class="badges"><span class="badge badge-type">Abstract Mark</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Noir Atelier</div><div class="brand-tagline">"For those who speak in silence."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Luxury Menswear Brand</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract mark + refined wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Affluent men, 30–55</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Mysterious, dark luxury, minimal</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Ultra thin serif, elegant spacing</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Suit lapel pin + packaging ribbon</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0a0a0a"></span><span class="chip" style="background:#c0a060"></span><span class="chip" style="background:#f5f5f0"></span><span class="chip-label">Near Black · Antique Gold · Ivory</span></div></div>
+  <div class="desc-block"><p>Ultra-luxury menswear brand. Abstract mark jo masculine energy aur mystery ko represent kare — koi obvious shape nahi. Logo suit ke lapel pe pin ki tarah bhi use hoga. Wordmark extra letter-spaced, ultra-thin. Koi element 3mm se chota nahi hona chahiye embossing ke liye. Sophisticated aur restrained — louder than silence.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Dark luxury aesthetic</li><li>Lapel pin ready</li><li>Extreme letter spacing</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Obvious masculine symbols</li><li>Colorful palette avoid</li><li>Heavy/thick fonts avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Tom Ford</span><span class="insp-tag">Bottega Veneta</span></div>
+</div>
+
+<!-- ═══ 27 ═══ -->
+<div class="card ac-green" data-tags="easy health">
+  <div class="card-header"><span class="task-num">TASK 27</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">FitZone Gym</div><div class="brand-tagline">"Train hard. Live strong."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Fitness Center / Gym</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Bold icon + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Fitness enthusiasts, 18–40</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Powerful, energetic, motivating</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Heavy condensed display</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Gym wall + membership card + tshirt</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a1a1a"></span><span class="chip" style="background:#dc2626"></span><span class="chip" style="background:#f5f5f5"></span><span class="chip-label">Black · Power Red · White</span></div></div>
+  <div class="desc-block"><p>Gym logo jo motivation inspire kare. "FZ" lettermark ya dumbbell ka non-generic abstract form. Logo gym ki 10-feet wall pe lagega, membership card pe bhi, aur t-shirt pe bhi print hoga. Condensed heavy typography. Red accent energy convey kare. Lightning bolt ya hexagon ka optional use allowed hai icon structure mein.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Heavy condensed font</li><li>High contrast design</li><li>Wall + shirt ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic dumbbell clip art</li><li>Thin/light fonts avoid</li><li>Pastel colors bilkul nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Gold's Gym</span><span class="insp-tag">UFC Gym</span><span class="insp-tag">Fitness First</span></div>
+</div>
+
+<!-- ═══ 28 ═══ -->
+<div class="card ac-teal" data-tags="medium tech">
+  <div class="card-header"><span class="task-num">TASK 28</span><div class="badges"><span class="badge badge-type">Lettermark</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">DevNest</div><div class="brand-tagline">"Where code finds its home."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Software Development Agency</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">"DN" lettermark + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Tech startups, enterprise clients</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Technical, modern, creative</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Monospace inspired or geometric</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">GitHub profile + website + proposals</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0f172a"></span><span class="chip" style="background:#6366f1"></span><span class="chip" style="background:#22d3ee"></span><span class="chip-label">Slate Dark · Indigo · Cyan</span></div></div>
+  <div class="desc-block"><p>"DN" lettermark mein subtle code/tech element integrate karo — jaise "D" ek bracket "<" jaisa ho, ya "N" mein circuit line. Nest concept bhi explore kar sakte ho — D ke andar N nested ho. Monospace font se inspired wordmark hoga. GitHub, LinkedIn, proposal documents — professional dev agency feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Code syntax inspiration</li><li>Nested/hidden concept</li><li>Dark theme version</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic laptop/monitor icon</li><li>Bright colors avoid</li><li>Decorative flourishes nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">GitHub</span><span class="insp-tag">Vercel</span><span class="insp-tag">Railway.app</span></div>
+</div>
+
+<!-- ═══ 29 ═══ -->
+<div class="card ac-red" data-tags="easy food">
+  <div class="card-header"><span class="task-num">TASK 29</span><div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">The Juice Lab</div><div class="brand-tagline">"Experiment with freshness."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Cold Press Juice Bar</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Wordmark + minimal icon</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Health-conscious, 20–40</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Fresh, scientific, modern</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Clean sans + script mix</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Juice bottle label + cafe board</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#16a34a"></span><span class="chip" style="background:#fde047"></span><span class="chip" style="background:#fb923c"></span><span class="chip" style="background:#f9fafb"></span><span class="chip-label">Greens · Yellow · Orange · White</span></div></div>
+  <div class="desc-block"><p>"Lab" word se scientific feel aani chahiye — beaker ya flask ka minimal line icon integrate karo juice drop ke saath. Bottle label pe use hoga — round sticker format mein design karo. "The" small, "Juice" bold, "Lab" serif — typography hierarchy banana. Vibrant natural colors jo freshness represent karein.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Lab + juice concept merge</li><li>Bottle-label format</li><li>Fresh vibrant colors</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic fruit clipart</li><li>Dark heavy design</li><li>Same size all words</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Innocent Drinks</span><span class="insp-tag">Suja Juice</span></div>
+</div>
+
+<!-- ═══ 30 ═══ -->
+<div class="card ac-purple" data-tags="hard">
+  <div class="card-header"><span class="task-num">TASK 30</span><div class="badges"><span class="badge badge-type">Geometric</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Prism Analytics</div><div class="brand-tagline">"Data. Clarity. Insight."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Data Analytics Company</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric prism mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Enterprise, data teams</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Intelligent, precise, modern</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Thin geometric sans, wide spacing</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Dashboard UI + conference banner</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1e1b4b"></span><span class="chip" style="background:#7c3aed"></span><span class="chip" style="background:#06b6d4"></span><span class="chip" style="background:#f0fdf4"></span><span class="chip-label">Deep Indigo · Purple · Cyan · Light</span></div></div>
+  <div class="desc-block"><p>Data analytics ka logo jis mein prism se light refract hoti ho — data mein se insight nikalna. Prism shape se rainbow spectrum ka ek data visualization jaise element nikle. Logo dashboard pe bhi lagega, conference banner pe bhi. Gradient use allowed hai sirf icon mein. Wordmark thin aur spaced out.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Prism + spectrum concept</li><li>Gradient in icon only</li><li>Data viz feel</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Bar chart cliche avoid</li><li>Literal magnifying glass nahi</li><li>Heavy wordmark avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Tableau</span><span class="insp-tag">Looker</span><span class="insp-tag">Palantir</span></div>
+</div>
+
+<!-- ═══ 31 ═══ -->
+<div class="card ac-gold" data-tags="medium desi">
+  <div class="card-header"><span class="task-num">TASK 31</span><div class="badges"><span class="badge badge-type">Emblem</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Roshan Academy</div><div class="brand-tagline">"Ilm se roshni, roshni se zindagi."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Private School / Academy</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Educational emblem/crest</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Parents, students K-12</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Inspiring, trustworthy, Pakistani</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Classic serif + Nastaleeq optional</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">School uniform badge + letterhead</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1e3a5f"></span><span class="chip" style="background:#c9952a"></span><span class="chip" style="background:#ffffff"></span><span class="chip-label">Royal Blue · Gold · White</span></div></div>
+  <div class="desc-block"><p>School ka emblem logo — open book + light/lantern ka combination. "Roshan" matlab roshni hai — is concept ko visually represent karo. School badge uniform pe sewn hoga, letterhead pe bhi use hoga. Emblem shape mein Urdu tagline bhi include karo. Classic aur prestigious feel jaise Oxford ya Cambridge ka desi version.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Book + light concept</li><li>Urdu tagline include karo</li><li>Badge emblem format</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Pencil/ruler clipart avoid</li><li>Childish font avoid</li><li>Too many elements</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Aitchison College</span><span class="insp-tag">Beaconhouse</span></div>
+</div>
+
+<!-- ═══ 32 ═══ -->
+<div class="card ac-teal" data-tags="easy food">
+  <div class="card-header"><span class="task-num">TASK 32</span><div class="badges"><span class="badge badge-type">Pictorial</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">Sizzle & Smoke</div><div class="brand-tagline">"Where fire meets flavor."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">BBQ Restaurant</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Bold pictorial + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Meat lovers, families</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Rustic, bold, meaty, masculine</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Rustic slab serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Restaurant signboard + menu cover</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#3d1a0a"></span><span class="chip" style="background:#e25c1a"></span><span class="chip" style="background:#f5c842"></span><span class="chip" style="background:#f5f0e8"></span><span class="chip-label">Dark Brown · Burnt Orange · Yellow · Cream</span></div></div>
+  <div class="desc-block"><p>BBQ restaurant ka rustic bold logo. Flame + meat cut (brisket ya rib shape) ka combination icon. Smoke wisps optional add kar sakte ho. "Sizzle" bold slab serif mein, "&" ampersand decorative, "Smoke" italic ya lighter weight. Wooden board pe engraved jaise lagni chahiye yeh logo. Masculine, hungry-making design.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Flame + meat concept</li><li>Rustic texture optional</li><li>Engraved wood feel</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Cartoonish animals avoid</li><li>Neon colors avoid</li><li>Feminine style avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Franklin Barbecue</span><span class="insp-tag">Salt & Char</span></div>
+</div>
+
+<!-- ═══ 33 ═══ -->
+<div class="card ac-purple" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 33</span><div class="badges"><span class="badge badge-type">Abstract</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Echo Studios</div><div class="brand-tagline">"Sound that moves you."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Music Production Studio</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Abstract sound wave mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Musicians, artists, labels</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Creative, dynamic, professional</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Modern display, unique character</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Spotify artist profile + studio door sign</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0f0f0f"></span><span class="chip" style="background:#a855f7"></span><span class="chip" style="background:#ec4899"></span><span class="chip-label">Near Black · Purple · Pink</span></div></div>
+  <div class="desc-block"><p>Music studio logo jis mein sound wave ya echo rings ka abstract form ho. "Echo" ka visual metaphor — concentric circles ya fading waves — creative geometric form mein. Gradient allowed hai icon mein (purple to pink). Spotify profile picture, studio glass door sign, album artwork — sab jagah use hoga.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Echo/wave abstract concept</li><li>Purple-pink gradient icon</li><li>Spotify-ready format</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Headphone cliche avoid</li><li>Musical note avoid</li><li>Too literal design nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Spotify</span><span class="insp-tag">SoundCloud</span><span class="insp-tag">Def Jam Records</span></div>
+</div>
+
+<!-- ═══ 34 ═══ -->
+<div class="card ac-blue" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 34</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Vault Real Estate</div><div class="brand-tagline">"Secure your dream home."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Luxury Real Estate Agency</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric icon + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Property buyers/sellers, 30–60</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Trustworthy, premium, stable</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Strong serif, confident</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">For sale signs + brochures + car</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1c2951"></span><span class="chip" style="background:#c9a84c"></span><span class="chip" style="background:#f8f6f0"></span><span class="chip-label">Deep Navy · Gold · Cream</span></div></div>
+  <div class="desc-block"><p>"Vault" concept — security aur protection. House shape ko vault door jaise treat karo — circular vault door handle ka element optional. Icon alone property signboard pe lagega. Car wrap bhi hogi so bold hona chahiye. For sale signs, brochure cover, business card — premium real estate feel. Gold foil stamp version bhi hona chahiye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Vault + house concept</li><li>Sign board ready</li><li>Gold foil version</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic house icon avoid</li><li>Red color avoid</li><li>Thin fragile design avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Zameen.com</span><span class="insp-tag">Sotheby's Realty</span></div>
+</div>
+
+<!-- ═══ 35 ═══ -->
+<div class="card ac-green" data-tags="hard">
+  <div class="card-header"><span class="task-num">TASK 35</span><div class="badges"><span class="badge badge-type">Environmental</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Kiran Foundation</div><div class="brand-tagline">"A ray of hope for every child."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Children's Charity</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Warm symbolic mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Donors, NGOs, public</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Warm, hopeful, trustworthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Rounded humanist, friendly</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Donation boxes + UN reports</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#f97316"></span><span class="chip" style="background:#fbbf24"></span><span class="chip" style="background:#1e3a5f"></span><span class="chip-label">Warm Orange · Yellow · Trust Blue</span></div></div>
+  <div class="desc-block"><p>"Kiran" means ray of light in Urdu. Logo mein kiran (light ray) ka abstract representation chahiye — sunrise ya single light ray jo darkness se nikle. Child ka direct silhouette avoid karo. Donation box pe bhi lagega, UNICEF style reports mein bhi. Warm hopeful feel jo donate karne ki urge create kare. Bilingual wordmark bonus.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Light ray abstract concept</li><li>Warm orange tones</li><li>Donation-box ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Child silhouette cliche</li><li>Sad imagery avoid</li><li>Cold blue palette avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Save the Children</span><span class="insp-tag">SOS Children's Villages</span></div>
+</div>
+
+<!-- ═══ 36 ═══ -->
+<div class="card ac-red" data-tags="medium fashion">
+  <div class="card-header"><span class="task-num">TASK 36</span><div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Raat Ki Raani</div><div class="brand-tagline">"Khushbu jo kabhi nahi bhooli jaati."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Luxury Perfume Brand</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Urdu/English dual wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Women, 25–50, urban Pakistan</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Mysterious, romantic, desi luxury</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Urdu Nastaleeq + elegant serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Perfume bottle + gift box</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a0a2e"></span><span class="chip" style="background:#9333ea"></span><span class="chip" style="background:#c9952a"></span><span class="chip" style="background:#f9f5f0"></span><span class="chip-label">Deep Purple · Violet · Gold · Ivory</span></div></div>
+  <div class="desc-block"><p>"Raat ki Raani" naam perfume bottle label pe aana hai — Urdu script mein bhi aur English mein bhi. Raat ki Raani flower ka ek minimal elegant motif optional. Bottle label ka shape vertical hoga. Gift box ke upar embossed gold foil pe bhi use hoga. Pakistani luxury brand feel — jaise kissi heritage fragrance house ka naya edition.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Urdu Nastaleeq explore</li><li>Midnight/deep purple tones</li><li>Bottle-label ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Bright/neon colors avoid</li><li>Modern sans avoid</li><li>Crowded layout avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Junaid Jamshed Attar</span><span class="insp-tag">Jo Malone</span><span class="insp-tag">Diptyque</span></div>
+</div>
+
+<!-- ═══ 37 ═══ -->
+<div class="card ac-teal" data-tags="easy tech">
+  <div class="card-header"><span class="task-num">TASK 37</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">CloudPost</div><div class="brand-tagline">"Deliver smarter, faster."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Email Marketing SaaS</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Simple icon + clean wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Marketers, small businesses</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Friendly, reliable, efficient</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Rounded sans, approachable</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">SaaS website + email signature</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0e7490"></span><span class="chip" style="background:#67e8f9"></span><span class="chip" style="background:#ffffff"></span><span class="chip-label">Deep Teal · Light Cyan · White</span></div></div>
+  <div class="desc-block"><p>Email marketing SaaS ka logo — cloud shape ke andar envelope/paper airplane hidden ho (negative space ya overlay technique). Friendly aur approachable feel. Website header pe lagega, email footer signature mein bhi. Favicon bhi hona chahiye. Two-color simple design jo dark background pe bhi acha lage.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Cloud + mail concept</li><li>Dark bg version bhi</li><li>Favicon ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic @ symbol avoid</li><li>Too flat/boring avoid</li><li>Multiple colors avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Mailchimp</span><span class="insp-tag">Brevo</span><span class="insp-tag">ConvertKit</span></div>
+</div>
+
+<!-- ═══ 38 ═══ -->
+<div class="card ac-gold" data-tags="hard desi">
+  <div class="card-header"><span class="task-num">TASK 38</span><div class="badges"><span class="badge badge-type">Vintage Seal</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Lahore Darbar Biryani</div><div class="brand-tagline">"Nawabi zaiqe ka asli tha'os."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Heritage Biryani Restaurant</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Nawabi heritage seal</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Food lovers, all ages</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Royal, Mughal, heritage pride</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Urdu Nastaleeq + classic serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Biryani box + restaurant wall</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#6b1f1f"></span><span class="chip" style="background:#d4a017"></span><span class="chip" style="background:#f5ede0"></span><span class="chip-label">Deep Maroon · Royal Gold · Cream</span></div></div>
+  <div class="desc-block"><p>Nawabi heritage biryani brand ka royal seal. Biryani handi ya karahi ka ornate illustration + Mughal arch/border design. Urdu mein "لاہور دربار بریانی" prominently dikhna chahiye. Biryani takeaway box pe sticker bhi hoga, restaurant wall art bhi. Yeh logo dekhte hi "asli Lahori khaana" feel aaye. Ornamental borders with Mughal pattern optional.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Urdu Nastaleeq text</li><li>Mughal ornamental border</li><li>Handi/karahi illustration</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Modern minimal style nahi</li><li>Western font avoid</li><li>Simple/plain design nahi</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Bundu Khan</span><span class="insp-tag">Karachi Biryani</span><span class="insp-tag">Lucknow Biryani House</span></div>
+</div>
+
+<!-- ═══ 39 ═══ -->
+<div class="card ac-blue" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 39</span><div class="badges"><span class="badge badge-type">Modern Flat</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">MindBridge Therapy</div><div class="brand-tagline">"Connecting minds, healing hearts."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Mental Health Practice</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Symbolic mark + wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Adults seeking therapy, 20–50</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Safe, warm, approachable, professional</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Soft rounded humanist sans</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Therapy room signage + website</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0369a1"></span><span class="chip" style="background:#7dd3fc"></span><span class="chip" style="background:#fde68a"></span><span class="chip" style="background:#f0fdf4"></span><span class="chip-label">Calm Blue · Light Blue · Soft Yellow · White</span></div></div>
+  <div class="desc-block"><p>Mental health therapy practice ka logo jo safe feel karaaye. "Bridge" concept — two minds ya two people ko connect karta hua abstract bridge shape. Head/brain silhouette seedha nahi use karna. Soft, non-threatening, welcoming. Website header, therapy room door plate, appointment cards — sab ke liye. Pakistani clients ke liye stigma-free modern feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Bridge/connection concept</li><li>Warm soft palette</li><li>Approachable rounded font</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Brain clipart avoid</li><li>Dark/heavy colors</li><li>Clinical cold feel avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">BetterHelp</span><span class="insp-tag">Talkspace</span><span class="insp-tag">Umang PK</span></div>
+</div>
+
+<!-- ═══ 40 ═══ -->
+<div class="card ac-red" data-tags="hard">
+  <div class="card-header"><span class="task-num">TASK 40</span><div class="badges"><span class="badge badge-type">Dynamic Logo</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Spectrum Creative Agency</div><div class="brand-tagline">"We make brands unforgettable."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Full-service Creative Agency</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Dynamic / flexible logomark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Brand clients, startups</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Bold, creative, versatile, premium</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Custom letterforms, distinctive</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Portfolio, proposals, Instagram</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a1a1a"></span><span class="chip" style="background:#ff6b35"></span><span class="chip" style="background:#f5c842"></span><span class="chip" style="background:#4361ee"></span><span class="chip-label">Black · Orange · Yellow · Blue</span></div></div>
+  <div class="desc-block"><p>Creative agency ka logo jo khud hi creative statement de. "S" initial ko ek powerful abstract mark mein banana hai jo spectrum ko represent kare. Logo ka color "variable" hona chahiye — kisi bhi client ke brand color mein adapt ho sake, lekin black version bhi equally strong ho. Meta-statement: agency ka logo agency ki capability dikhaye.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Color variable concept</li><li>Strong black-only version</li><li>"S" creative abstraction</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Paint brush cliche avoid</li><li>Pencil icon avoid</li><li>Generic creative symbols</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Pentagram</span><span class="insp-tag">Sagmeister & Walsh</span><span class="insp-tag">Landor</span></div>
+</div>
+
+<!-- ═══ 41 ═══ -->
+<div class="card ac-green" data-tags="easy food">
+  <div class="card-header"><span class="task-num">TASK 41</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">Happy Belly</div><div class="brand-tagline">"Good food, happy tummy!"</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Kids Tiffin Service</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Playful illustrated combo</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Parents with school kids</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Fun, safe, nutritious, happy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bubbly, rounded, kid-friendly</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Tiffin box sticker + WhatsApp order</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#f97316"></span><span class="chip" style="background:#22c55e"></span><span class="chip" style="background:#facc15"></span><span class="chip" style="background:#fff"></span><span class="chip-label">Orange · Green · Yellow · White</span></div></div>
+  <div class="desc-block"><p>Kids tiffin service ka cute logo. Tiffin box ka smiling face character banana hai — simple, happy, round. Yeh sticker tiffin box pe lagega, WhatsApp business profile pe bhi. Logo dekhte hi "healthy + fun" feel aaye. Round sticker format mein design karo. Parents ko trust feel ho aur bachon ko excitement.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Smiling tiffin character</li><li>Round sticker format</li><li>Bright happy colors</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Serious/formal feel</li><li>Dark colors avoid</li><li>Complex illustration</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Kellogg's</span><span class="insp-tag">Happy Meal</span></div>
+</div>
+
+<!-- ═══ 42 ═══ -->
+<div class="card ac-purple" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 42</span><div class="badges"><span class="badge badge-type">Tech Brand</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Nexora AI</div><div class="brand-tagline">"Intelligence, amplified."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">AI Software Company</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric AI-inspired mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Enterprise tech buyers</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Intelligent, futuristic, trustworthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Sharp geometric sans, tech feel</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Investor deck + SaaS website</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0f172a"></span><span class="chip" style="background:#818cf8"></span><span class="chip" style="background:#38bdf8"></span><span class="chip-label">Near Black · Lavender · Cyan</span></div></div>
+  <div class="desc-block"><p>AI company ka logo jis mein neural network ya data flow ka abstract geometric form ho. "N" initial ya hexagonal node structure. Gradient allowed — lavender to cyan. Investor pitch deck ka cover page pe bhi ye logo hoga. No brain icon, no robot — abstract intelligence represent karo. Subtle glow effect optional in digital version.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Neural network geometry</li><li>Subtle gradient allowed</li><li>Investor-deck ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Robot face avoid</li><li>Brain icon cliche</li><li>Circuit board literal avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">OpenAI</span><span class="insp-tag">Anthropic</span><span class="insp-tag">DeepMind</span></div>
+</div>
+
+<!-- ═══ 43 ═══ -->
+<div class="card ac-red" data-tags="easy desi">
+  <div class="card-header"><span class="task-num">TASK 43</span><div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">Pehli Barish</div><div class="brand-tagline">"Woh pehli barish ki khushboo…"</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Home Fragrance / Candles</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Poetic Urdu-influenced wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Women, 22–40, nostalgic</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Nostalgic, poetic, petrichor, dreamy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Script + Urdu feel, light weight</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Candle label + gift box lid</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#4a6a8a"></span><span class="chip" style="background:#b8d4e8"></span><span class="chip" style="background:#8b6a40"></span><span class="chip" style="background:#f5f0e8"></span><span class="chip-label">Monsoon Blue · Light Blue · Earth · Cream</span></div></div>
+  <div class="desc-block"><p>"Pehli Barish" — first rain — ka dreamy poetic logo. Roman Urdu ya Urdu script ka elegant use. Rain drop ka minimal subtle mark optional. Candle label (cylindrical) ke around go-around design bhi sochna. Gift box lid pe foil print. Nostalgia aur petrichor (mitti ki khushboo) ka visual representation.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Script/poetic typography</li><li>Rainy blue tones</li><li>Candle label format</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Bold heavy font avoid</li><li>Bright colors avoid</li><li>Corporate feel avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Aesop</span><span class="insp-tag">Diptyque</span><span class="insp-tag">Bridgewater Candles</span></div>
+</div>
+
+<!-- ═══ 44 ═══ -->
+<div class="card ac-gold" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 44</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Compass Consulting</div><div class="brand-tagline">"Direction for your business."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Business Strategy Consultants</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric compass mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">SME owners, executives</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Directional, expert, reliable</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Confident clean serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Business cards + office signage</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a2744"></span><span class="chip" style="background:#c9952a"></span><span class="chip" style="background:#f8f6f0"></span><span class="chip-label">Midnight Blue · Gold · Cream</span></div></div>
+  <div class="desc-block"><p>Consulting firm ka compass-themed logo — lekin seedha compass drawing nahi. Compass ka abstract geometric reinterpretation karo jis mein North Star ya direction arrows ka minimal form ho. Logo business card embossing ke liye suitable hona chahiye. Office wall plaque bhi hoga. Authoritative aur direction-giving feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Abstract compass concept</li><li>Embossing-ready</li><li>Clean geometric shapes</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Literal compass drawing</li><li>Multiple colors avoid</li><li>Complex details avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Bain</span><span class="insp-tag">BCG</span><span class="insp-tag">Roland Berger</span></div>
+</div>
+
+<!-- ═══ 45 ═══ -->
+<div class="card ac-teal" data-tags="hard health">
+  <div class="card-header"><span class="task-num">TASK 45</span><div class="badges"><span class="badge badge-type">Brand System</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Zindagi Plus</div><div class="brand-tagline">"Live more, worry less."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Health Insurance App</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">App icon + wordmark system</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Working professionals, families</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Reassuring, modern, life-affirming</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Friendly modern sans, medium weight</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">iOS app + insurance documents</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#065f46"></span><span class="chip" style="background:#34d399"></span><span class="chip" style="background:#ecfdf5"></span><span class="chip-label">Deep Green · Mint · Light Mint</span></div></div>
+  <div class="desc-block"><p>"Zindagi" means life. "Plus" means more/addition. Logo mein "+" symbol ko life-affirming way mein banana hai — seedha red cross nahi. Heartbeat + plus ka abstract combination ya zindagi (life) ka flow representation. iOS app icon (squircle), insurance policy PDF header, billboard — sab ke liye. Reassuring green tones, modern feel.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Life + plus creative concept</li><li>Reassuring greens</li><li>iOS squircle ready</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Red cross (trademarked)</li><li>Hospital feel avoid</li><li>Scary/clinical tone</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Oscar Health</span><span class="insp-tag">Alan Insurance</span><span class="insp-tag">EFU Pakistan</span></div>
+</div>
+
+<!-- ═══ 46 ═══ -->
+<div class="card ac-blue" data-tags="easy">
+  <div class="card-header"><span class="task-num">TASK 46</span><div class="badges"><span class="badge badge-type">Wordmark</span><span class="badge badge-easy">Easy</span></div></div>
+  <div class="brand-block"><div class="brand-name">BookNook</div><div class="brand-tagline">"Your cozy corner of stories."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Independent Bookstore</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Illustrated wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Book lovers, 20–60</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Warm, intellectual, cozy, indie</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Warm serif, slightly vintage</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Store signage + tote bags + bookmarks</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#2c1810"></span><span class="chip" style="background:#d4a853"></span><span class="chip" style="background:#f5f0e8"></span><span class="chip" style="background:#4a7c59"></span><span class="chip-label">Dark Brown · Gold · Cream · Sage</span></div></div>
+  <div class="desc-block"><p>Independent bookshop ka charming wordmark. "Book" ke andar "O" ko book spine ya open book se replace karo. "Nook" typography cozy corner jaisi feel de. Tote bag, bookmark, store signage — sab pe acha lage. Slightly worn/vintage texture optional. Warm literary feel jo academia meets coziness.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Book integrated in type</li><li>Warm editorial tones</li><li>Tote bag ready design</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic open book clip</li><li>Cold/modern aesthetic</li><li>Too many typefaces</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Shakespeare & Co</span><span class="insp-tag">Readings Pakistan</span></div>
+</div>
+
+<!-- ═══ 47 ═══ -->
+<div class="card ac-purple" data-tags="hard tech">
+  <div class="card-header"><span class="task-num">TASK 47</span><div class="badges"><span class="badge badge-type">Abstract</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Cipher Labs</div><div class="brand-tagline">"Breaking limits, not barriers."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Blockchain / Web3 Startup</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Geometric abstract mark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Crypto/Web3 community</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Cutting-edge, decentralized, bold</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Futuristic geometric, custom</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Discord avatar + crypto whitepaper</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#0a0a0f"></span><span class="chip" style="background:#00ff9f"></span><span class="chip" style="background:#7b2fff"></span><span class="chip-label">Near Black · Matrix Green · Crypto Purple</span></div></div>
+  <div class="desc-block"><p>Blockchain startup ka logo jo decentralization aur encryption ko represent kare. "C" initial ko geometric cipher wheel ya hexagonal chain pattern se banana. Neon glow effect digital version mein allowed hai. Discord server icon, NFT watermark, whitepaper cover — sab ke liye. Dark backgrounds pe primarily use hoga. Web3 community mein familiar yet unique.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Dark bg primary version</li><li>Cipher/code geometry</li><li>Neon accent allowed</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Bitcoin logo copy avoid</li><li>Chain links literal avoid</li><li>Light background primary</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Solana</span><span class="insp-tag">Polygon</span><span class="insp-tag">Chainlink</span></div>
+</div>
+
+<!-- ═══ 48 ═══ -->
+<div class="card ac-green" data-tags="medium desi">
+  <div class="card-header"><span class="task-num">TASK 48</span><div class="badges"><span class="badge badge-type">Combination</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Hifazat Security</div><div class="brand-tagline">"Aapki hifazat, hamara farz."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Private Security Company</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Bold emblem + bilingual wordmark</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Businesses, housing societies</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Strong, professional, trustworthy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Bold military-inspired, serif</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Uniform patch + vehicle + gate sign</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#1a1a1a"></span><span class="chip" style="background:#d4a017"></span><span class="chip" style="background:#1e3a5f"></span><span class="chip-label">Black · Gold · Navy Blue</span></div></div>
+  <div class="desc-block"><p>Pakistani private security company ka uniform patch logo. Shield shape mein "H" initial ya abstract shield mark. Urdu mein "حفاظت" bhi likha ho neeche. Uniform sleeve pe sewn patch hoga, vehicle door pe vinyl decal, gate signboard pe bhi. Military precision feel — strong borders, authoritative typography. Security force credibility important hai.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Patch emblem format</li><li>Urdu text include karo</li><li>Authoritative bold design</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Friendly/soft colors avoid</li><li>Thin fonts avoid</li><li>Modern minimal avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">G4S</span><span class="insp-tag">Pakistan Rangers insignia</span></div>
+</div>
+
+<!-- ═══ 49 ═══ -->
+<div class="card ac-red" data-tags="medium">
+  <div class="card-header"><span class="task-num">TASK 49</span><div class="badges"><span class="badge badge-type">Retro</span><span class="badge badge-medium">Medium</span></div></div>
+  <div class="brand-block"><div class="brand-name">Radio Gali</div><div class="brand-tagline">"Old tunes, new vibes."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Retro Music Podcast / Radio</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">Retro badge + vintage type</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Music nostalgics, 25–55</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Nostalgic, warm, analog, cozy</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">1960s–70s retro display font</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Podcast cover + merch tshirt</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#2c1a0e"></span><span class="chip" style="background:#e8a838"></span><span class="chip" style="background:#c4533a"></span><span class="chip" style="background:#f5ede0"></span><span class="chip-label">Dark Brown · Mustard · Brick Red · Cream</span></div></div>
+  <div class="desc-block"><p>Retro music podcast ka nostalgic badge logo. Vintage radio ya microphone ka stylized illustration — 1960s poster art style. "Radio" bold retro display font mein, "Gali" light weight ya italic mein. Podcast cover (3000x3000px square) ke liye design karo primarily. Spotify, Apple Podcasts, YouTube — sab pe acha lage. Worn/aged texture optional add karo.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Vintage radio illustration</li><li>1960s color palette</li><li>Podcast square format</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Modern flat design avoid</li><li>Bright neon colors avoid</li><li>Digital/tech feel avoid</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">Radio Pakistan vintage</span><span class="insp-tag">Coke Studio</span><span class="insp-tag">Vox Media</span></div>
+</div>
+
+<!-- ═══ 50 ═══ -->
+<div class="card ac-blue" data-tags="hard desi">
+  <div class="card-header"><span class="task-num">TASK 50</span><div class="badges"><span class="badge badge-type">Complete Rebrand</span><span class="badge badge-hard">Hard</span></div></div>
+  <div class="brand-block"><div class="brand-name">Pakistan Reads</div><div class="brand-tagline">"Ek kitaab, hazaar zindagiyaan."</div></div>
+  <div class="detail-grid">
+    <div class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">National Literacy Campaign</span></div>
+    <div class="detail-item"><span class="detail-key">Logo Style</span><span class="detail-val">National movement identity</span></div>
+    <div class="detail-item"><span class="detail-key">Target Audience</span><span class="detail-val">Government, donors, general public</span></div>
+    <div class="detail-item"><span class="detail-key">Mood / Feel</span><span class="detail-val">Inspiring, national pride, accessible</span></div>
+    <div class="detail-item"><span class="detail-key">Font Direction</span><span class="detail-val">Strong humanist + Nastaleeq Urdu</span></div>
+    <div class="detail-item"><span class="detail-key">Format Needed</span><span class="detail-val">Govt documents + billboards + books</span></div>
+  </div>
+  <div class="detail-item" style="margin-bottom:14px"><span class="detail-key">Color Palette</span><div class="color-chips"><span class="chip" style="background:#006400"></span><span class="chip" style="background:#ffffff"></span><span class="chip" style="background:#c4a020"></span><span class="chip-label">Pakistan Green · White · Gold</span></div></div>
+  <div class="desc-block"><p>Pakistan ki national literacy campaign ka identity logo — bilkul government aur UN level ka standard. Open book jo crescent aur star ki tarah shape mein ho — Pakistani flag se symbolically linked. Urdu mein tagline "ایک کتاب، ہزار زندگیاں" prominently aaye. Billboard, government gazette, school textbook cover, UNICEF reports — sab use karein. Simple enough ke illiterate bhi samjhe, sophisticated enough ke donor trust kare.</p></div>
+  <div class="dos-donts">
+    <div class="do-block"><div class="dd-title">✓ Karo</div><ul class="dd-list"><li>Pakistan flag colors</li><li>Book + crescent concept</li><li>Urdu + English bilingual</li><li>Billboard-ready bold design</li></ul></div>
+    <div class="dont-block"><div class="dd-title">✗ Mat Karo</div><ul class="dd-list"><li>Generic book icon avoid</li><li>Corporate feel avoid</li><li>Complex intricate design</li><li>Western branding style</li></ul></div>
+  </div>
+  <div class="inspiration"><span class="insp-label">Inspo:</span><span class="insp-tag">UNESCO branding</span><span class="insp-tag">Alif Ailaan</span><span class="insp-tag">Parwarish PK</span></div>
+</div>
+
+</div><!-- /tasks-grid -->
+
+<footer class="site-footer">
+  <strong>50 Logo Design Task Briefs</strong> — MNS Students Practice Series &nbsp;·&nbsp; Real client brief style &nbsp;·&nbsp; Har task naya challenge hai 🎨
+</footer>
+
+<script>
+function filterCards(tag, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.card').forEach(card => {
+    if (tag === 'all') {
+      card.style.display = '';
+    } else {
+      const tags = card.getAttribute('data-tags') || '';
+      card.style.display = tags.includes(tag) ? '' : 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>
